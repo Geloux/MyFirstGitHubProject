@@ -11,3 +11,7 @@ HTML5, Git, GitHub
 # Author
 
 Ian Bugarin
+
+# My Learning Experience
+
+I learned that Git is used to track changes and manage versions of a project. GitHub allows me to store and share my projects online. I also learned how to create a repository, commit changes, and push my files from my local computer to GitHub.
